@@ -1,0 +1,30 @@
+{
+  "PurchaseRequisitions": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "LineKey": "FIC-A|REQ-10|1",
+          "Company": "FIC-A",
+          "Project": "LAB",
+          "RequestedDecimal": "22.50",
+          "Status": "Approved"
+        }
+      }
+    ]
+  },
+  "PurchaseOrders": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "LineKey": "FIC-A|PO-10|1",
+          "Company": "FIC-A",
+          "LinkedRequisition": "REQ-10",
+          "AmountDecimal": "10.45",
+          "Status": "Confirmed"
+        }
+      }
+    ]
+  }
+}

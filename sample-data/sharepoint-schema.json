@@ -1,0 +1,36 @@
+{
+  "PurchaseRequisitions": {
+    "key": "LineKey",
+    "select": [
+      "LineKey",
+      "Company",
+      "Project",
+      "RequestedDecimal",
+      "Status"
+    ],
+    "fields": {
+      "LineKey": "string",
+      "Company": "string",
+      "Project": "string",
+      "RequestedDecimal": "string",
+      "Status": "string"
+    }
+  },
+  "PurchaseOrders": {
+    "key": "LineKey",
+    "select": [
+      "LineKey",
+      "Company",
+      "LinkedRequisition",
+      "AmountDecimal",
+      "Status"
+    ],
+    "fields": {
+      "LineKey": "string",
+      "Company": "string",
+      "LinkedRequisition": "string",
+      "AmountDecimal": "string",
+      "Status": "string"
+    }
+  }
+}

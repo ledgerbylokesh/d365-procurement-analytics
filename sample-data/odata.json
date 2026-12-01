@@ -1,0 +1,6 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoPurchaseOrders",
+ "value":[
+ {"company":"FIC-A","id":"PO-10","line":"1","project":"LAB","vendor":"V-SAMPLE-1","category":"Equipment","date":"2026-11-02","currency":"USD","amount":"10.45","status":"Confirmed","requisition":"REQ-10","requisitionLine":"1"},
+ {"company":"FIC-A","id":"PO-11","line":"1","project":"LAB","vendor":"V-SAMPLE-1","category":"Equipment","date":"2026-11-04","currency":"USD","amount":"12.41","status":"Received","requisition":"REQ-10","requisitionLine":"1"},
+ {"company":"FIC-B","id":"PO-10","line":"1","project":"LAB","vendor":"V-SAMPLE-1","category":"Services","date":"2026-11-02","currency":"EUR","amount":"5.16","status":"Confirmed","requisition":"REQ-10","requisitionLine":"1"}
+ ]}

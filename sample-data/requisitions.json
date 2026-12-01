@@ -1,0 +1,2 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoPurchaseRequisitions",
+ "value":[{"company":"FIC-A","id":"REQ-10","line":"1","project":"LAB","vendor":"V-SAMPLE-1","category":"Equipment","date":"2026-10-30","currency":"USD","amount":"22.50","status":"Approved"}]}
